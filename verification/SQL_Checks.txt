@@ -1,0 +1,29 @@
+Database: 11.8.9-MariaDB-0+deb13u1 from Debian
+PASS Schema and seed import: all 16 tables created
+PASS Four student fixtures imported
+PASS PBKDF2-SHA256 demo hash: admin
+PASS PBKDF2-SHA256 demo hash: student
+PASS PBKDF2-SHA256 demo hash: faculty
+PASS PBKDF2-SHA256 demo hash: ben
+PASS PBKDF2-SHA256 demo hash: faculty2
+PASS Actual graduating-list query: Ama only, GPA 3.50
+PASS Graduation classification threshold is applied
+PASS Fee charge/payment balance is GHS 1500.00
+PASS Duplicate registration rejected by unique key
+PASS One stored grade per enrollment
+PASS Referenced course deletion restricted
+PASS Graded enrollment deletion restricted
+PASS Negative fee rejected
+PASS Unknown grade rejected
+PASS Out-of-range GPA rejected
+PASS Pending result excludes an otherwise qualified student
+PASS Repeated pass counts credits once and all graded attempts in GPA
+PASS Missing required-course pass excludes a student
+PASS Rollback restores original report outcome
+PASS Create/read/update persist across statements
+PASS Unreferenced row can be deleted
+PASS Concurrent capacity check: exactly one seat awarded
+PASS 10,004-student dataset imported
+PASS Late-page query returns 25 rows on the larger dataset
+Dataset creation/query seconds: 17.595
+SQL integration checks passed. C++/CLI, ODBC and Windows Forms are NOT executed by this script.

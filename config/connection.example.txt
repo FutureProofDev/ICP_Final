@@ -1,0 +1,1 @@
+DSN=UARMS;UID=uarms_app;
